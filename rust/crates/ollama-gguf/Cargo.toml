@@ -1,0 +1,17 @@
+[package]
+name = "ollama-gguf"
+description = "Reader for GGUF model file metadata"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+bstr.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
