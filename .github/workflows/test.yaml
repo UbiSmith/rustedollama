@@ -414,7 +414,7 @@ jobs:
     needs: [changes]
     strategy:
       matrix:
-        os: [ubuntu-latest, macos-26-xlarge, windows-latest]
+        os: [ubuntu-latest, macos-26, windows-latest]
     runs-on: ${{ matrix.os }}
     env:
       CGO_ENABLED: '1'
@@ -525,7 +525,7 @@ jobs:
     needs: [changes]
     strategy:
       matrix:
-        os: [ubuntu-latest, macos-26-xlarge]
+        os: [ubuntu-latest, macos-26]
     runs-on: ${{ matrix.os }}
     env:
       CGO_ENABLED: '1'
