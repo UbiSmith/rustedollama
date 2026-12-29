@@ -1,0 +1,20 @@
+[package]
+name = "ollama-store"
+description = "Read-only access to the local Ollama model store"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+ollama-core.workspace = true
+same-file.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
